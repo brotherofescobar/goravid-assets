@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102f2b">
+  <meta name="description" content="Download the official Goravid logo. Personalised nutrition for endurance athletes.">
+  <title>Goravid — Endurance nutrition</title>
+  <link rel="icon" type="image/png" href="goravid.png">
+  <style>
+    @font-face{font-family:Inter;src:url(fonts/Inter_400Regular.ttf) format("truetype");font-display:swap}
+    @font-face{font-family:Inter;src:url(fonts/Inter_900Black_Italic.ttf) format("truetype");font-weight:900;font-style:italic;font-display:swap}
+    *{box-sizing:border-box}
+    body{margin:0;background:#102f2b;color:#f9f8f1;font:1rem/1.5 Inter,system-ui,sans-serif}
+    main{isolation:isolate;position:relative;min-height:100vh;min-height:100svh;display:grid;place-items:center;overflow:hidden;padding:3rem 1.25rem}
+    .lines{position:absolute;z-index:-1;width:100%;height:100%;inset:0;fill:none;stroke:#375a51;stroke-width:1}
+    section{text-align:center;background:#102f2b;box-shadow:0 0 60px 48px #102f2b;border-radius:4rem}
+    img{display:block;width:clamp(7.5rem,22vmin,11rem);height:auto;margin:0 auto}
+    h1{font:italic 900 clamp(3.35rem,11vw,6.25rem)/1 Inter,system-ui,sans-serif;letter-spacing:-.072em;padding-right:.09em;margin:0;color:#c5f58b}
+    p{margin:1rem auto 2.4rem;max-width:24em;font-size:clamp(1rem,2.4vw,1.15rem);letter-spacing:-.022em;text-wrap:balance}
+    a{display:inline-flex;align-items:center;justify-content:center;gap:.7rem;min-height:3.25rem;padding:.75rem 1.55rem;border-radius:4rem;background:#c5f58b;color:#102f2b;text-decoration:none;letter-spacing:-.025em}
+    a:hover{background:#f9f8f1}
+    a:focus-visible{outline:3px solid #f9f8f1;outline-offset:5px}
+    small{display:block;color:#bdd0c8;font-size:.81rem;margin-top:.85rem}
+  </style>
+</head>
+<body>
+  <main>
+    <svg class="lines" aria-hidden="true" viewBox="0 0 1440 900" preserveAspectRatio="none">
+      <defs>
+        <path id="ridge" d="M-50 600 C90 570 125 365 258 345 S477 332 509 194 S613 9 785 -46"/>
+        <g id="range">
+          <use href="#ridge"/><use href="#ridge" y="-25"/><use href="#ridge" y="-50"/><use href="#ridge" y="-75"/>
+          <use href="#ridge" y="-100"/><use href="#ridge" y="-125"/><use href="#ridge" y="-150"/><use href="#ridge" y="-175"/>
+          <use href="#ridge" y="-200"/><use href="#ridge" y="-225"/><use href="#ridge" y="-250"/><use href="#ridge" y="-275"/>
+        </g>
+      </defs>
+      <use href="#range"/><use href="#range" transform="rotate(180 720 450)"/>
+    </svg>
+    <section aria-labelledby="brand">
+      <img src="goravid.png" width="300" height="300" alt="">
+      <h1 id="brand">Goravid</h1>
+      <p>Personalised nutrition for endurance athletes.</p>
+      <a href="goravid.png" download="goravid.png">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+        Download logo
+      </a>
+      <small>PNG &nbsp;·&nbsp; 300 × 300 px</small>
+    </section>
+  </main>
+</body>
+</html>
